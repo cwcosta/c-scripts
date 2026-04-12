@@ -13,4 +13,4 @@ int main() {
         printf("N\n");
     }
     return 0;
-}
+} 

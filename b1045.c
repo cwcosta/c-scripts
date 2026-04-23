@@ -68,23 +68,23 @@ int main() {
     //mecanismo de triangulo
     if (An >= (Bn+Cn)) {
         printf("NAO FORMA TRIANGULO\n");
-    }
+        }
     else {
         if ((An*An) == (Bn * Bn) + (Cn * Cn)) {
         printf("TRIANGULO RETANGULO\n");
-    }
+        }
     if ((An*An) > (Bn * Bn) + (Cn * Cn)) {
         printf("TRIANGULO OBTUSANGULO\n");
-    }
+        }
     if ((An*An) < (Bn * Bn) + (Cn * Cn)) {
         printf("TRIANGULO ACUTANGULO\n");
-    }
+        }
     if (An == Bn && An == Cn) {
         printf("TRIANGULO EQUILATERO\n");
-    }
+        }
     if (An == Bn && Cn != An || An == Cn && Bn != An || Bn == Cn && An != Bn) {
         printf("TRIANGULO ISOSCELES\n");
-    }
+        }
     }
 
     return 0;

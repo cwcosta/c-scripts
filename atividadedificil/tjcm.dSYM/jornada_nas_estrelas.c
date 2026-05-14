@@ -27,5 +27,8 @@ int main() {
     else if (td1 == td2 && td2 > td3) {
         printf(":(\n");
     }
+    else {
+        printf(":)\n");
+    }
     return 0;
 }   

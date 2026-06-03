@@ -9,8 +9,9 @@ int main() {
     for (int i = 2; i < N; i++) {
         v[i] = v[i-1] + v[i-2];
     }
-    for (int i = 0; i < N; i++) {
+    for (int i = N-1; i >= 1; i--) {
         printf("%d ", v[i]);
     }
+    printf("1\n");
     return 0;
 }

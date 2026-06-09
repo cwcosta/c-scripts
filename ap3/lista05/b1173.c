@@ -8,7 +8,7 @@ int main() {
         V[i] = V[i-1] * 2;
     }
     for (i = 0; i < 10; i++) {
-        printf("V[%i] = %i\n", i, V[i]);
+        printf("N[%i] = %i\n", i, V[i]);
     }
     return 0;
 }

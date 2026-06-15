@@ -2,15 +2,14 @@
 #include <stdlib.h>
 
 int main() {
-    int n, i, j, distancia[10], menor = 100, salvar;
+    int n, i, j, distancia[10], menor = 100, salvar, coco = 0;
     int QT, S;
-    int Q[10]; int POS[10];
+    int Q[10];
     scanf("%d", &n);
-    scanf("%d %d", &QT, &S);
-    while (i < n) {
+    while (coco < n) {
+        scanf("%d %d", &QT, &S);
         for (i = 0; i < QT; i++) {
             scanf("%d", &Q[i]);
-            POS[i] = i;
             distancia[i] = abs(S - Q[i]);
         }
         
@@ -21,7 +20,8 @@ int main() {
            }
         }
         printf("%i\n", salvar+1);
-        scanf("%d %d", &QT, &S);
+        coco++;
+        menor = 100;
     }
     return 0;
 }

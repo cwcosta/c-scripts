@@ -11,7 +11,7 @@ int main() {
             par[par_c] = num;
             par_c++;
         }
-        else if (num % 2 == 1) {
+        else {
             impar[impar_c] = num;
             impar_c++;
         }
@@ -29,11 +29,11 @@ int main() {
         }
         j++;
     }
-    for (i = 0; i < par_c-1; i++) {
-        printf("par[%i] = %i\n", i, par[i]);
+    for (i = 0; i < impar_c; i++) {
+        printf("impar[%i] = %i\n", i, impar[i]);
     }
-    for (i = 0; i < impar_c-1; i++) {
-        printf("par[%i] = %i\n", i, impar[i]);
+    for (i = 0; i < par_c; i++) {
+        printf("par[%i] = %i\n", i, par[i]);
     }
     return 0;
 }

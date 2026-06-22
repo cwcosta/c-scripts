@@ -27,4 +27,4 @@ int main() {
     }
     printf("%.1lf\n", valort);
     return 0;
-}
+}   

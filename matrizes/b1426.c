@@ -9,9 +9,7 @@ int main() {
         //1. preencher as posicoes impares do vetor
         for (j = 1; j <= 9; j++) {
             for (k = 1; k <= 9; k++) {
-                if (j % 2 != 0 && k % 2 != 0) {
-                    scanf("%d", &matriz[j][k]);
-                    break;
+                if (j % 2 != 0 && k % 2 != 0) { 
                 }
             }
         }

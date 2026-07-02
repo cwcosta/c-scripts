@@ -1,30 +1,32 @@
 #include <stdio.h>
  
 int main() {
-    int linha, i, j;
-    double resultfinal, soma = 0;
-    double M[12][12];
+    float M[12][12];
+    int i, j;
     char operacao;
-    scanf("%d", &linha);
+    int L;
+    float soma = 0;
+    float resultOp;
+    scanf("%d", &L);
     getchar();
     scanf("%c", &operacao);
 
     for (i = 0; i < 12; i++) {
         for (j = 0; j < 12; j++) {
-            scanf("%lf", &M[i][j]);
+            scanf("%f", &M[i][j]);
         }
     }
 
-        for (j = 0; j < 12; j++) {
-            if (operacao == 'S') {
-                soma = (long) soma + M[linha][j];
-                resultfinal = soma;
-            }
-            else if (operacao == 'M') {
-                soma = (long) soma + M[linha][j];
-                resultfinal = soma/12;
-            }
+    for (i = 0; i < 12; i++) {
+        if (operacao == 'S') {
+            soma = (float) soma + M[L][i];
+            resultOp = soma;
         }
-    printf("%.1lf\n", resultfinal);
+        else if (operacao == 'M') {
+            soma = (float) soma + M[L][i];
+            resultOp = soma/12;
+        }
+    }
+    printf("%.1f\n", resultOp);
     return 0;
 }
